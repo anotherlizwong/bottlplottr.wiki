@@ -5,7 +5,7 @@ Welcome to the bottlplottr wiki!
 **philip**
 * ~~grid fixed~~
 * refactor with data-binding
-* menu, menu divs, background, howto
+* menu pallet, click cap to perform the paint, squish the buttons together
 
 **wong**
 * replace caps with actual cap photos
@@ -13,9 +13,8 @@ Welcome to the bottlplottr wiki!
 * print css
 
 **extra**
-* menu pallet
-* click cap to perform the paint
-* squish the buttons together
+* menu, menu divs, background, howto
+
 
 
 ## phase 3
