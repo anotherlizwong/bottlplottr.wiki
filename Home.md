@@ -3,7 +3,7 @@ Welcome to the bottlplottr wiki!
 ## phase 2
 
 **philip**
-* grid fixed
+* ~~grid fixed~~
 * refactor with data-binding
 * menu, menu divs, background, howto
 
