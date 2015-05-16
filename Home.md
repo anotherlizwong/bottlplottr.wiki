@@ -13,7 +13,9 @@ Welcome to the bottlplottr wiki!
 * print css
 
 **extra**
-menu pallet, click cap to perform the paint, squish the buttons together
+* menu pallet
+* click cap to perform the paint
+* squish the buttons together
 
 
 ## phase 3
