@@ -4,7 +4,7 @@ Welcome to the bottlplottr wiki!
 
 **philip**
 * ~~grid fixed~~
-* refactor with data-binding
+* ~~refactor with data-binding~~
 * menu pallet, click cap to perform the paint, squish the buttons together
 
 **wong**
